@@ -10,8 +10,17 @@ Install procedures
 * create an ansible-vars dir under the ansible home dir to contain platform specific configs and inventories
 * install and configure cas using our dfc-cas-overlay
 * install postgres databases
-* initialize the databases:
-    ansible-playbook -i inventories/your_inventory.yaml -e @group_vars/your_groupvars db-migrations.yaml -e fmode=init
+
+
+## Setup databases
+
+* add group vars and inventories as expected by db-migrations.yaml
+* run the playbook
+
+```
+ansible-playbook -i inventories/your_inventory.yaml -e @group_vars/your_groupvars db-migrations.yaml -e fmode=init
+
+```
 
 
 

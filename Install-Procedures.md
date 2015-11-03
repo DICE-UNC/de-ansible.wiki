@@ -15,6 +15,10 @@ Install procedures
 ## Setup databases
 
 * add group vars and inventories as expected by db-migrations.yaml
+* underneath ansible-vars add inventory.yaml and vars.yaml
+* run the db-creator playbook to create the users and schema for the various databases
+
+
 * run the playbook
 
 ```

@@ -10,6 +10,7 @@ Install procedures
 * create an ansible-vars dir under the ansible home dir to contain platform specific configs and inventories
 * install and configure cas using our dfc-cas-overlay
 * install postgres databases
+    http://yum.postgresql.org/9.4/redhat/rhel-6-x86_64/pgdg-centos94-9.4-2.noarch.rpm
 
 
 ## Setup databases

@@ -17,15 +17,15 @@ Install procedures
 
 * add group vars and inventories as expected by db-migrations.yaml
 * underneath ansible-vars add inventory.yaml and vars.yaml
+
+
+* run the systems playbook
+
+```
+ansible-playbook -i inventories/your_inventory.yaml -e @group_vars/your_groupvars systems.yaml
+
+```
 * run the db-creator playbook to create the users and schema for the various databases
-
-
-* run the playbook
-
-```
-ansible-playbook -i inventories/your_inventory.yaml -e @group_vars/your_groupvars db-migrations.yaml -e fmode=init
-
-```
-
-
+note: if you're running local tests and are naughtily using passwordless-sudo: add the following line to your db VM's /etc/sudoers:
+    %vagrant ALL = (postgres) NOPASSWD: ALL
 

@@ -23,10 +23,10 @@ Install procedures
 
 ```
 ansible-playbook -i inventories/your_inventory.yaml -e @group_vars/your_groupvars systems.yaml
-
 ```
 * run the db-creator playbook to create the users and schema for the various databases
 note: if you're running local tests and are naughtily using passwordless-sudo: add the following line to your db VM's /etc/sudoers:
 
+```
     %vagrant ALL = (postgres) NOPASSWD: ALL
-
+```

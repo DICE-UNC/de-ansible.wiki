@@ -8,4 +8,7 @@ Install procedures
 * yum install curl on all boxes
 * on ansible head node clone de-ansible into the ansible home dir
 * create an ansible-vars dir under the ansible home dir to contain platform specific configs and inventories
+* install and configure cas using our dfc-cas-overlay
+* install postgres databases
+
 

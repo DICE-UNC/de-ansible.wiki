@@ -2,8 +2,9 @@ Install procedures
 
 ## Prerequisites
 
-* Create an ansible user on all boxes, select a head node, create ssh key, distribute public keys, needs sudo on all boxes
-* **$ yum install ansible on all boxes**
+* Create an ansible user on all boxes, select a head node, generate ssh key, distribute public keys, needs sudo on all boxes
+* install ansible on all boxes:  
+**$ yum install ansible**
 * **$ yum install python-simplejson python-httplib2 curl** on all boxes
 * on ansible head node clone de-ansible into the ansible home dir
 * in your cloned de-ansible repo, run: **$ ansible-galaxy install --force -r requirements.yaml**

@@ -3,15 +3,12 @@ Install procedures
 ## Prerequisites
 
 * Create an ansible user on all boxes, select a head node, create ssh key, distribute public keys, needs sudo on all boxes
-* yum install ansible on all boxes
-* yum install python-simplejson on all boxes
-* yum install curl on all boxes
+* **$ yum install ansible on all boxes**
+* **$ yum install python-simplejson python-httplib2 curl** on all boxes
 * on ansible head node clone de-ansible into the ansible home dir
 * create an ansible-vars dir under the ansible home dir to contain platform specific configs and inventories
 * install and configure cas using our dfc-cas-overlay
-* install postgres databases
-    http://yum.postgresql.org/9.4/redhat/rhel-6-x86_64/pgdg-centos94-9.4-2.noarch.rpm
-
+* install postgres databases: **$ yum install http://yum.postgresql.org/9.4/redhat/rhel-6-x86_64/pgdg-centos94-9.4-2.noarch.rpm**
 
 ## Setup databases
 

@@ -50,3 +50,22 @@ Clojure seems to complain about not being able to download jars, possibly need t
 
 
 ```
+
+When building kifshare, you need grunt and npm libraries, which seem to want proxies defined in an entirely different way, through settings in npm.  Per Marcin..
+
+
+I took the global approach and set the proxy and https-proxy variables in /usr/etc/npmrc
+
+npm config ls -l indicates that /usr is the prefix for your npm install, so /usr/etc/npmrc is the global config file.
+
+I believe that your global module installs will land in /usr/lib/node_modules
+
+
+so /usr/etc/nmprc contains:
+
+```
+proxy = http://gateway.ad.renci.org:8080
+https-proxy = http://gateway.ad.renci.org:8080
+
+
+```

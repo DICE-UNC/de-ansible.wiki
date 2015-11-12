@@ -10,15 +10,26 @@ Install procedures
 * on ansible head node clone de-ansible into the ansible home dir
 * in your cloned de-ansible repo, install ansible requirements:  
 **$ ansible-galaxy install --force -r requirements.yaml**
+** Each server needs python-simplejson, curl, python-httplib2 (yum or apt)
+** install docker on all involved servers/containers
 * create an ansible-vars dir under the ansible home dir to contain platform specific configs and inventories
 * install and configure cas using our dfc-cas-overlay
-* install postgres databases:  
+* install postgres databases note that this is optional, the iplant deploy-services will alternately be able to configure these databases:  
 **$ yum install http://yum.postgresql.org/9.4/redhat/rhel-6-x86_64/pgdg-centos94-9.4-2.noarch.rpm**
 
-## Setup databases
+## Setup databases (if doing this manually, otherwise, skip ahead to the data container)
 
 * add group vars and inventories as expected by db-migrations.yaml
 * underneath ansible-vars add inventory.yaml and vars.yaml
+
+
+## Data Container
+
+Data container work is in a private repo, which we need to formalize (mc), in the meantime, we build our own data container docker image and serve it out of a private docker registry, per this [nice setup instructions](https://www.digitalocean.com/community/tutorials/how-to-set-up-a-private-docker-registry-on-ubuntu-14-04)
+
+
+
+
 
 
 * run the systems playbook

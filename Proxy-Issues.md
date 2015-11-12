@@ -1,3 +1,25 @@
+Docker proxy settings are located in /etc/sysconfig/docker
+the content is the following:
+
+```
+export HTTP_PROXY=http://gateway.ad.renci.org:8080
+export HTTPS_PROXY=http://gateway.ad.renci.org:8080
+```
+After adding this commands such as docker search and docker pull work
+
+for git per user settings are in ~/.gitconfig, these are referred to as global settings
+system wide settings are in /etc/gitconfig and I prefer them since they are truly global
+```
+[http]
+        proxy = http://gateway.ad.renci.org:8080/
+[https]
+        proxy = http://gateway.ad.renci.org:8080/
+```
+
+
+
+
+
 Clojure seems to complain about not being able to download jars, possibly need to update the maven proxy in settings.xml for the ansible user
 
 ```xml

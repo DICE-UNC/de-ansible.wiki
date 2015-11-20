@@ -31,6 +31,7 @@ Data container work is in a private repo, which we need to formalize (mc), in th
 
 ## Setup back end systems
 
+ansible-playbook -i inventories/your_inventory.yaml -e @group_vars/your_groupvars provision-services-host.yml
 
 * run the systems playbook
 

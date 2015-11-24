@@ -10,6 +10,8 @@ Install procedures
 * install prereqs: **$ ansible-playbook -i inventory -e @group_vars -s -K bootstrap.yaml**
 * install docker, pip, etc.: **$ ansible-playbook -i inventory -e @group_vars -s -K provision-services-host.yml**
 * install java on services VM: **$ ansible-playbook -i inventory -e @group_vars -s -K provision-java.yaml**
+* install condor (TBD)
+* verify cleared for launch: **$ ansible-playbook -i inventory -e @group_vars -s -K verify-PRE_DEPLOY.yaml**
 * pull the trigger on the backend: **$ ansible-playbook -i inventory -e @group_vars -s -K deploy-backend.yaml**
 * install and configure cas using our dfc-cas-overlay
 * install postgres databases note that this is optional, the iplant deploy-services will alternately be able to configure these databases:  

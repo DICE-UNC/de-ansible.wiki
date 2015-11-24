@@ -6,11 +6,10 @@ Install procedures
 * install python prereqs on all boxes:  
 **$ yum install python-simplejson python-httplib2 curl** (update: including this in bootstrap.yaml)
 * on ansible head node clone de-ansible into the ansible home dir 
-* in your cloned de-ansible repo, install ansible requirements:  
-**$ ansible-galaxy install --force -r requirements.yaml**
-* install prereqs: **ansible-playbook -i inventory -e @group_vars -K bootstrap.yaml**
-* install docker on all involved servers/containers: **ansible-playbook -i inventory -e @group_vars -K docker.yaml **
+* in your cloned de-ansible repo, install ansible requirements: **$ ansible-galaxy install --force -r requirements.yaml**
 * create an ansible-vars dir under the ansible home dir to contain platform specific configs and inventories
+* install prereqs: **$ ansible-playbook -i inventory -e @group_vars -K bootstrap.yaml**
+* install docker on all involved servers/containers: **$ ansible-playbook -i inventory -e @group_vars -K docker.yaml **
 * install and configure cas using our dfc-cas-overlay
 * install postgres databases note that this is optional, the iplant deploy-services will alternately be able to configure these databases:  
 **$ yum install http://yum.postgresql.org/9.4/redhat/rhel-6-x86_64/pgdg-centos94-9.4-2.noarch.rpm**

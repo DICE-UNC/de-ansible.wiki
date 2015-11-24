@@ -9,6 +9,7 @@ Install procedures
 * install python prereqs on all boxes: **$ yum install curl python-httplib2 python-simplejson** (update: including this in bootstrap.yaml, see next command)
 * install prereqs: **$ ansible-playbook -i inventory -e @group_vars -s -K bootstrap.yaml**
 * install docker, pip, etc.: **$ ansible-playbook -i inventory -e @group_vars -s -K provision-services-host.yml**
+* pull the trigger on the backend: **$ ansible-playbook -i inventory -e @group_vars -s -K deploy-backend.yaml**
 * install and configure cas using our dfc-cas-overlay
 * install postgres databases note that this is optional, the iplant deploy-services will alternately be able to configure these databases:  
 **$ yum install http://yum.postgresql.org/9.4/redhat/rhel-6-x86_64/pgdg-centos94-9.4-2.noarch.rpm**

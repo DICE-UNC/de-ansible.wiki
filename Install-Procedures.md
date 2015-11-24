@@ -4,8 +4,8 @@ Install procedures
 
 * Create an ansible user on all boxes, select a head node, generate ssh key, distribute public keys, needs sudo on all boxes
 * install python prereqs on all boxes:  
-**$ yum install python-simplejson python-httplib2 curl**
-* on ansible head node clone de-ansible into the ansible home dir (including this in bootstrap.yaml)
+**$ yum install python-simplejson python-httplib2 curl** (update: including this in bootstrap.yaml)
+* on ansible head node clone de-ansible into the ansible home dir 
 * in your cloned de-ansible repo, install ansible requirements:  
 **$ ansible-galaxy install --force -r requirements.yaml**
 ** Each server needs python-simplejson, curl, python-httplib2 (yum or apt)

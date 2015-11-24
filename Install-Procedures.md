@@ -8,8 +8,8 @@ Install procedures
 * on ansible head node clone de-ansible into the ansible home dir 
 * in your cloned de-ansible repo, install ansible requirements:  
 **$ ansible-galaxy install --force -r requirements.yaml**
-** Each server needs python-simplejson, curl, python-httplib2 (yum or apt)
-** install docker on all involved servers/containers
+* install prereqs: **ansible-playbook -i inventory -e @group_vars -K bootstrap.yaml**
+* install docker on all involved servers/containers: **ansible-playbook -i inventory -e @group_vars -K docker.yaml **
 * create an ansible-vars dir under the ansible home dir to contain platform specific configs and inventories
 * install and configure cas using our dfc-cas-overlay
 * install postgres databases note that this is optional, the iplant deploy-services will alternately be able to configure these databases:  

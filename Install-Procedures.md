@@ -3,11 +3,10 @@ Install procedures
 ## Prerequisites
 
 * Create an ansible user on all boxes, select a head node, generate ssh key, distribute public keys, needs sudo on all boxes
-* install python prereqs on all boxes:  
-**$ yum install curl python-httplib2 python-pip python-simplejson** (update: including this in bootstrap.yaml)
 * on ansible head node clone de-ansible into the ansible home dir 
 * in your cloned de-ansible repo, install ansible requirements: **$ ansible-galaxy install --force -r requirements.yaml**
 * create an ansible-vars dir under the ansible home dir to contain platform specific configs and inventories
+* install python prereqs on all boxes: **$ yum install curl python-httplib2 python-pip python-simplejson** (update: including this in bootstrap.yaml, see next command)
 * install prereqs: **$ ansible-playbook -i inventory -e @group_vars -K bootstrap.yaml**
 * install docker on all involved servers/containers: **$ ansible-playbook -i inventory -e @group_vars -K docker.yaml**
 * install and configure cas using our dfc-cas-overlay

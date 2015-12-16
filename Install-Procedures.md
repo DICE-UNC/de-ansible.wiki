@@ -12,7 +12,7 @@ Install procedures
 * install java on services VM: **$ ansible-playbook -i inventory -e @group_vars -s -K provision-java.yaml**
 * install condor work in progress, see [here](https://github.com/DICE-UNC/de-ansible/wiki/Condor-install-and-config-notes) though Don has a somewhat functional playbook: **$ ansible-playbook -i inventory -e @group_vars -s -K verify-PRE_DEPLOY.yaml**
 * verify cleared for launch: **$ ansible-playbook -i inventory -e @group_vars -s -K verify-PRE_DEPLOY.yaml**
-* pull the trigger on the backend: **$ ansible-playbook -i inventory -e @group_vars -s -K deploy-backend.yaml**
+* pull the trigger: **$ ansible-playbook -i inventory -e @group_vars -s -K deploy-prod.yaml**
 * install and configure cas using our dfc-cas-overlay
 * install postgres databases note that this is optional, the iplant deploy-services will alternately be able to configure these databases:  
 **$ yum install http://yum.postgresql.org/9.4/redhat/rhel-6-x86_64/pgdg-centos94-9.4-2.noarch.rpm**

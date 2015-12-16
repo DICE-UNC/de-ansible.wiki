@@ -10,7 +10,7 @@ Install procedures
 * install prereqs: **$ ansible-playbook -i inventory -e @group_vars -s -K bootstrap.yaml**
 * install docker, pip, etc.: **$ ansible-playbook -i inventory -e @group_vars -s -K provision-services-host.yml**
 * install java on services VM: **$ ansible-playbook -i inventory -e @group_vars -s -K provision-java.yaml**
-* install condor work in progress, see [here](https://github.com/DICE-UNC/de-ansible/wiki/Condor-install-and-config-notes)
+* install condor work in progress, see [here](https://github.com/DICE-UNC/de-ansible/wiki/Condor-install-and-config-notes) though Don has a somewhat functional playbook: **$ ansible-playbook -i inventory -e @group_vars -s -K verify-PRE_DEPLOY.yaml**
 * verify cleared for launch: **$ ansible-playbook -i inventory -e @group_vars -s -K verify-PRE_DEPLOY.yaml**
 * pull the trigger on the backend: **$ ansible-playbook -i inventory -e @group_vars -s -K deploy-backend.yaml**
 * install and configure cas using our dfc-cas-overlay

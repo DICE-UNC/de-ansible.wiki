@@ -37,6 +37,17 @@ notification_db_targz: https://everdene.iplantcollaborative.org/jenkins/job/data
 
 ```
 
+See also https://everdene.iplantcollaborative.org/jenkins/job/databases-dev/
+
+facepalm commands to run:
+
+based on template
+
+```
+java -jar /tmp/facepalm-standalone.jar -m {{fmode}} {{db_version_flag|default('')}} -h {{curr_db_host}} -p {{curr_db_port}} -d {{curr_db_name}} -U {{curr_db_user}} -A {{curr_db_admin}} {{tgz_flag}}
+
+```
+
 
 ## Data Container
 

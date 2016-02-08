@@ -48,6 +48,13 @@ java -jar /tmp/facepalm-standalone.jar -m {{fmode}} {{db_version_flag|default(''
 
 ```
 
+de db
+
+```
+java -jar /tmp/facepalm-standalone.jar -m  {{db_version_flag|default('')}} -h {{curr_db_host}} -p {{curr_db_port}} -d {{curr_db_name}} -U {{curr_db_user}} -A {{curr_db_admin}} {{tgz_flag}}
+
+
+```
 
 ## Data Container
 

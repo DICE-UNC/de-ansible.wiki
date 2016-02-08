@@ -23,6 +23,20 @@ Install procedures
 * add group vars and inventories as expected by db-migrations.yaml
 * underneath ansible-vars add inventory.yaml and vars.yaml
 
+Locations for database tars(from group vars):
+
+```
+
+
+
+db_targz: https://everdene.iplantcollaborative.org/jenkins/job/databases-dev/lastSuccessfulBuild/artifact/databases/de-database-schema/database.tar.gz
+jexdb_targz: https://everdene.iplantcollaborative.org/jenkins/job/databases-dev/lastSuccessfulBuild/artifact/databases/jex-db/jex-db.tar.gz
+metadata_db_targz: https://everdene.iplantcollaborative.org/jenkins/job/databases-dev/lastSuccessfulBuild/artifact/databases/metadata/metadata-db.tar.gz
+notification_db_targz: https://everdene.iplantcollaborative.org/jenkins/job/databases-dev/lastSuccessfulBuild/artifact/databases/notification-db/notification-db.tar.gz
+
+
+```
+
 
 ## Data Container
 

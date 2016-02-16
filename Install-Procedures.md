@@ -51,7 +51,7 @@ java -jar /tmp/facepalm-standalone.jar -m {{fmode}} {{db_version_flag|default(''
 de db
 
 ```
-java -jar /tmp/facepalm-standalone.jar -m  {{db_version_flag|default('')}} -h {{curr_db_host}} -p {{curr_db_port}} -d {{curr_db_name}} -U {{curr_db_user}} -A {{curr_db_admin}} {{tgz_flag}}
+java -jar /tmp/facepalm-standalone.jar -m  init -h dfc-test-vmlab3.edc.renci.org -p 5432 -d de -U username -A adminuser database.tar.gz
 
 
 ```

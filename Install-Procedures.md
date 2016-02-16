@@ -51,7 +51,16 @@ java -jar /tmp/facepalm-standalone.jar -m {{fmode}} {{db_version_flag|default(''
 de db
 
 ```
-java -jar /tmp/facepalm-standalone.jar -m  init -h dfc-test-vmlab3.edc.renci.org -p 5432 -d de -U username -A adminuser database.tar.gz
+java -jar /tmp/facepalm-standalone.jar -m  init -h dfc-test-vmlab3.edc.renci.org -p 5432 -d de -U de -A postgres database.tar.gz
+
+
+```
+
+
+jex db
+
+```
+java -jar /tmp/facepalm-standalone.jar -m  init -h dfc-test-vmlab3.edc.renci.org -p 5432 -d jex -U jex_user -A postgres jex-db.tar.gz
 
 
 ```

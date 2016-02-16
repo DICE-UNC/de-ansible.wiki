@@ -51,7 +51,7 @@ java -jar /tmp/facepalm-standalone.jar -m {{fmode}} {{db_version_flag|default(''
 de db
 
 ```
-java -jar /tmp/facepalm-standalone.jar -m  init -h dfc-test-vmlab3.edc.renci.org -p 5432 -d de -U de -A postgres database.tar.gz
+java -jar target/facepalm-standalone.jar -m  init -h dfc-test-vmlab3.edc.renci.org -p 5432 -d de -U de -A postgres database.tar.gz
 
 
 ```
@@ -60,7 +60,27 @@ java -jar /tmp/facepalm-standalone.jar -m  init -h dfc-test-vmlab3.edc.renci.org
 jex db
 
 ```
-java -jar /tmp/facepalm-standalone.jar -m  init -h dfc-test-vmlab3.edc.renci.org -p 5432 -d jex -U jex_user -A postgres jex-db.tar.gz
+java -jar target/facepalm-standalone.jar -m  init -h dfc-test-vmlab3.edc.renci.org -p 5432 -d jex -U jex_user -A postgres jex-db.tar.gz
+
+
+```
+
+
+
+metadata db
+
+```
+java -jar target/facepalm-standalone.jar -m  init -h dfc-test-vmlab3.edc.renci.org -p 5432 -d metadata -U metadata_db -A postgres metadata-db.tar.gz
+
+
+```
+
+
+
+notification db
+
+```
+java -jar target/facepalm-standalone.jar -m  init -h dfc-test-vmlab3.edc.renci.org -p 5432 -d notifications -U notification_user -A postgres notification-db.tar.gz
 
 
 ```

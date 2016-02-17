@@ -11,8 +11,8 @@
 
 ### dfc-test-vmlab3.edc.renci.org 172.25.8.98
 
-* Postgres de
-* Postgres metadata
+* Postgres databases
+* Grouper
 
 ### dfc-test-vmlab4.edc.renci.org 172.25.8.99 
 
